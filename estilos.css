@@ -1,0 +1,306 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+
+
+#cajaprincipal{
+    height: 300px;
+    width: 100%;
+    background-size: contain;
+    position: fixed;
+    top: 0;
+    
+}
+
+#cajafondo{
+     height: 300px;
+    width: 850px;
+    background-image: url(img/banner\ cocina.webp);
+    background-size: contain;
+    position: absolute;
+    top: 0;
+    right: 0;
+    animation: aparecer 2s ease-in-out forwards;
+}
+
+
+#cajatitulo{
+    height: 300px;
+    width: 825px;
+    background-image: url(img/Nero\ Giallo\ Bianco\ Evento\ Sportivo\ Maratona\ Banner.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: absolute;
+    margin-left: auto;
+    margin-right: auto;
+    animation: aparecer 2s ease-in-out forwards;
+    
+}
+
+#cajaoferta{
+    height: 200px;
+    width: 300px;
+    position: absolute;
+    background-image: url(img/cocina.png);
+    background-size: 220px;
+    background-repeat: no-repeat;
+    font-family: "Roboto Condensed", sans-serif;
+    top: 25px;
+    left: 40px;
+}
+
+#cajaoferta2{
+    height: 200px;
+    width: 300px;
+    position: absolute;
+    background-image: url(img/match.png);
+    background-size: 200px;
+    background-repeat: no-repeat;
+    font-family: "Roboto Condensed", sans-serif;
+    top: 76px;
+    left: 150px;
+    
+}
+
+#cajaen{
+    height: 100px;
+    width: 100px;
+    color: beige;
+    font-size: 25px;
+    font-family: "Oswald", sans-serif;
+    padding-left: 35px;
+    padding-top: 10px;
+    animation: aparecer 2s ease-in-out forwards;
+}
+
+#cajaboton{
+    width: 300px;
+    height: 60px;
+    position: absolute;
+    border-radius: 15px;
+    border: 5px black solid;
+    background-color: rgba(240, 255, 255, 0.479);
+    right: 25px;
+    top: 25px;
+    text-align: center;
+    font-family: "Oswald", sans-serif;
+    font-size: 40px;
+    transition: 1s;
+}
+
+#cajaboton:hover{
+    border-radius: 15px;
+    border: 5px rgb(255, 255, 255) solid;
+    background-color: rgba(0, 0, 0, 0.479);
+    color: white;
+    right: 25px;
+    top: 25px;
+    text-align: center;
+    font-family: "Oswald", sans-serif;
+    font-size: 40px;
+    width: 330px;
+    height: 70px;
+    transition: 1s;
+}
+
+#cajaaliento{
+    width: 370px;
+    height: 135px;
+    font-size: 25px;
+    position: absolute;
+    color: beige;
+    font-family: "Oswald", sans-serif;
+    top: 180px;
+    text-align: center;
+    
+    
+}
+
+@media all and (max-width: 960px){
+    #cajaboton{
+        width: 140px;
+        font-size: 33px;
+        transition: 1s;
+    }
+
+    #cajaboton:hover{
+        width: 160px;
+        height: 55px;
+        font-size: 35px;
+        transition: 1s;
+    }
+
+    #cajatitulo{
+        transition: 2s;
+    }
+}
+
+@media all and (max-width: 790px){
+    #cajaboton{
+        width: 150px;
+    }
+
+    #cajaboton:hover{
+        width: 160px;
+        height: 55px;
+        font-size: 35px;
+    }
+
+    #cajatitulo{
+        width: 450px;
+        transition: 2s;
+    }
+
+    #cajaoferta{
+        width: 350px;
+        left: 20px;
+    }
+
+    #cajaoferta2{
+        left: 120px;
+    }
+
+    #cajaaliento{
+        width: 385px;
+        font-size: 20px;
+        text-align: left;
+        left: 10px;
+    }
+}
+
+@media all and (max-width: 640px){
+
+    #cajaboton{
+        width: 100px;
+        height: 70px;
+        font-size: 25px;
+    }
+
+    #cajaboton:hover{
+        width: 115px;
+        height: 85px;
+        font-size: 30px;
+    }
+
+    #cajatitulo{
+        width: 600px;
+        transition: 2s;
+    }
+
+    #cajaoferta{
+        width: 300px;
+        left: 20px;
+    }
+
+    #cajaoferta2{
+        left: 120px;
+    }
+
+    #cajaaliento{
+        width: 300px;
+    }
+}
+
+@media all and (max-width: 540px){
+    #cajaprincipal{
+        background-color: black;
+    }
+    
+    #cajafondo{
+        display: none;
+    }
+    
+    #cajaboton{
+        width: 100px;
+        height: 70px;
+        top: 200px;
+        font-size: 25px;
+        transition: 1s;
+        animation: aparecer 2s ease-in-out forwards;
+    }
+
+    #cajaboton:hover{
+        top: 200px;
+        font-size: 30px;
+        height: 90px;
+        width: 110px;
+    }
+
+    #cajatitulo{
+        width: 2040px;
+        transition: 2s;
+    }
+
+    #cajaoferta{
+        width: 300px;
+        transition: 1s;
+    }
+
+    #cajaoferta2{
+        transition: 1s;
+    }
+
+    #cajaaliento{
+        left: 5px;
+    }
+}
+
+@media all and (max-width: 485px){
+    #cajatitulo{
+        background-size: 2000px;
+    }
+
+    #cajaboton{
+        height: 40px;
+        top: 230px;
+        font-size: 22px;
+    }
+
+    #cajaboton:hover{
+        border: 3px solid white;
+        color: white;
+        background-color: rgba(0, 0, 0, 0.473);
+        transition: 1s;
+        height: 50px;
+        top: 230px;
+        font-size: 25px;
+    }
+
+    #cajaoferta{
+        height: 70px;
+        width: 200px;
+        top: 70px;
+        background-size: 180px;
+        transition: 1s;
+    }
+
+     #cajaoferta2{
+        height: 70px;
+        width: 200px;
+        top: 120px;
+        background-size: 170px;
+        transition: 1s;
+    }
+
+    #cajaaliento{
+        display: none;
+    }
+
+    #cajaen{
+        display: none;
+    }
+}
+
+@keyframes aparecer {
+    0%{
+        height: 0px;
+        display: none;
+    }
+
+    100%{
+        height: 300px;
+        background-color: rgba(0, 0, 0, 0);
+    }
+}
